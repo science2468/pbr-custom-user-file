@@ -22,7 +22,7 @@ jobs:
 
       - name: Download latest sing-box
         run: |
-          apt install sing-box -y
+          sudo apt install sing-box -y
 
       - name: Compile JSON rules to SRS
         run: |
